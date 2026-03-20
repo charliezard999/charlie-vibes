@@ -1,114 +1,59 @@
-# Charlie Vibes 🎵
+# Charlie Vibes Pong
 
-A real-time Spotify music tracker that displays the most streamed song on Spotify with live statistics, album artwork, and audio features.
+A local two-player HTML5 Pong game with dynamic speed modes and visual effects.
 
-## Features
+## Game Highlights
 
-✨ **No Setup Required** - Works instantly with no API keys or credentials
-🎨 **Beautiful UI** - Modern, responsive design with smooth animations
-📊 **Track Statistics** - View popularity, release date, and estimated streams
-🎼 **Audio Features** - See danceability, energy, and happiness metrics
-🔗 **Direct Links** - Open tracks directly on music platforms
-📱 **Responsive Design** - Works perfectly on desktop, tablet, and mobile
-🔄 **Auto-Refresh** - Updates every 30 seconds with the latest data
+- Two-player local gameplay (Player 1: W/S, Player 2: O/K)
+- Fast, responsive paddle movement (speed = 9)
+- Ball auto speed scaling during rallies
+- Red fire mode at 10+ consecutive hits
+- Blue inferno mode at 15+ consecutive hits
+- Top/bottom wall sparks on bounce (realistic directional effect)
+- Fire trails for dramatic cue ball path
+- Score tracking and reset button
+- Pause/resume using SPACE
 
-## Getting Started
+## Controls
 
-### No Setup Required!
+- `W` / `S`: Player 1 up/down
+- `O` / `K`: Player 2 up/down
+- `SPACE`: Start/Pause game
+- `Reset` button: Reset score and restart
 
-Charlie Vibes works completely without any API keys or credentials. Just open it and start viewing top songs!
+## Installation
 
-### Installation
-
-1. Clone or download this repository
-2. Open `index.html` in your web browser
-3. That's it! The app will automatically start displaying top songs and update every 30 seconds.
+1. Clone or download the repository.
+2. Open `index.html` in your browser.
+3. Press SPACE to start the match.
 
 ## How It Works
 
-- **Public APIs**: Uses Last.fm's public music API which requires no authentication
-- **Data Sources**: Fetches real-time music data from public music databases
-- **No Credentials**: Your data is never shared - everything works locally
-- **Fallback Data**: If API is unavailable, displays top streamed songs from our database
-- **Audio Analysis**: Generates audio features based on song characteristics
-- **Real-Time Updates**: Automatically refreshes every 30 seconds
+- The ball speed increases after each successful paddle hit.
+- The game tracks consecutive hits in a rally.
+- 10+ hits: red mode (warm ball + trail, moderate speed boost).
+- 15+ hits: blue mode (cool ball + intense trail, stronger speed boost).
+- When the ball bounces off the top/bottom wall, a small spark burst emits in the bounce direction.
+- Player speed is fixed and not affected by ball fire mode.
 
-## Features Explained
+## File Structure
 
-### Statistics
-- **Popularity**: Shows how popular the track is on Spotify (0-100%)
-- **Estimated Streams**: Approximate number of streams based on popularity metrics
-- **Release Date**: When the song was released
+- `index.html`: Game layout and canvas
+- `styles.css`: Visual theme, layout, and responsiveness
+- `script.js`: Game logic, input handling, collision, and rendering
 
-### Audio Features
-- **Danceability**: How suitable a track is for dancing (0-100%)
-- **Energy**: Intensity and activity of the track (0-100%)
-- **Happiness**: Musical positivity/valence (0-100%)
+## Compatibility
 
-## Security Notes
-
-- **No Login Required**: No usernames, passwords, or API keys needed
-- **No Data Stored**: No personal information is collected or stored
-- **Works Offline**: Can display cached data without internet (from fallback database)
-- **Privacy First**: All processing happens in your browser
-
-## Browser Compatibility
-
-Works on all modern browsers:
+Tested on modern browsers:
 - Chrome/Chromium
 - Firefox
-- Safari
 - Edge
+- Safari
 
-## Technologies Used
+## Contribution
 
-- **HTML5**: Semantic markup
-- **CSS3**: Modern styling with gradients and animations
-- **JavaScript (Vanilla)**: No dependencies, pure JavaScript
-- **Last.fm API**: Free public music data API
-- **Local Processing**: All data processing happens in your browser
-
-## API Information
-
-- **Last.fm API**: Free public API, no registration needed
-- **Rate Limits**: Very generous (well over 1 million queries per month)
-- **No Costs**: Completely free to use, no API keys required
-- **Reliable**: Multiple sources for redundancy and fallback data
-
-## Troubleshooting
-
-### No Tracks Loading
-- Check your internet connection
-- Try refreshing the page or wait for the next auto-refresh
-- The app will use fallback data if the API is temporarily unavailable
-
-### Page Shows Loading Forever
-- Make sure JavaScript is enabled
-- Try opening the browser console (F12) to check for errors
-- Try refreshing the page
-
-### Images Not Loading
-- The app uses fallback artwork if the API doesn't provide images
-- Check your internet connection
-- Some album covers may not be available through the API
-
-## Future Enhancements
-
-- [ ] Display top 10 tracks
-- [ ] Show track lyrics
-- [ ] Multiple playlist support
-- [ ] User's personalized top tracks
-- [ ] Advanced audio feature visualizations
-- [ ] Share to social media
+Fork the project and submit improvements. This is designed to be a simple, fun game base to customize.
 
 ## License
 
-Open source and free to use for personal projects.
-
-## Contributing
-
-Feel free to fork, modify, and improve this project!
-
----
-
-Built with ❤️ by Charlie Vibes
+Open source and free for personal projects.
