@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pong Game - 2 Players</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎾1V1 PONG</h1>
+            <p class="subtitle">2 Player Local Multiplayer</p>
+        </header>
+
+        <div class="game-container">
+            <div class="scores">
+                <div class="player-score">
+                    <p class="player-label">Player 1 (W/S)</p>
+                    <p class="score" id="player1Score">0</p>
+                </div>
+                <div class="divider">VS</div>
+                <div class="player-score">
+                    <p class="player-label">Player 2 (O/K)</p>
+                    <p class="score" id="player2Score">0</p>
+                </div>
+            </div>
+
+            <canvas id="pongCanvas" width="800" height="400"></canvas>
+
+            <div class="controls">
+                <p><strong>Player 1:</strong> W to move up, S to move down</p>
+                <p><strong>Player 2:</strong> O to move up, K to move down</p>
+                <p><strong>Space:</strong> Start/Pause Game</p>
+                <button id="resetBtn" class="reset-btn">Reset Game</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
